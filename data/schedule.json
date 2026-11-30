@@ -41,11 +41,11 @@
   },
   "overrides": {},
   "lastScrape": {
-    "checkedAt": "2026-11-26T15:56:36+00:00",
+    "checkedAt": "2026-11-30T18:02:09+00:00",
     "agrees": true,
     "observed": {
       "black": "2026-12-04",
-      "blue": "2026-11-27",
+      "blue": "2026-12-25",
       "brown": "2026-12-11"
     }
   }
