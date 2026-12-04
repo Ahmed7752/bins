@@ -39,13 +39,19 @@
       "colour": "#b45309"
     }
   },
-  "overrides": {},
+  "overrides": {
+    "2026-12-25": {
+      "bin": "blue",
+      "movedTo": "2026-12-27",
+      "noticedAt": "2026-12-04"
+    }
+  },
   "lastScrape": {
-    "checkedAt": "2026-11-30T18:02:09+00:00",
-    "agrees": true,
+    "checkedAt": "2026-12-04T06:30:28+00:00",
+    "agrees": false,
     "observed": {
-      "black": "2026-12-04",
-      "blue": "2026-12-25",
+      "black": "2026-12-18",
+      "blue": "2026-12-27",
       "brown": "2026-12-11"
     }
   }
