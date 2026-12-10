@@ -43,11 +43,11 @@
     "2026-12-25": {
       "bin": "blue",
       "movedTo": "2026-12-27",
-      "noticedAt": "2026-12-07"
+      "noticedAt": "2026-12-10"
     }
   },
   "lastScrape": {
-    "checkedAt": "2026-12-07T18:11:17+00:00",
+    "checkedAt": "2026-12-10T21:33:54+00:00",
     "agrees": false,
     "observed": {
       "black": "2026-12-18",
